@@ -1,10 +1,11 @@
 name: UserSearch
-url: https://www.usersearch.org
-description: Searches for a username, email or phone across 3,000+ sites, including dating sites and forums.
+url: https://usersearch.com/
+description: Research usernames, email addresses and phone numbers across public and premium data sources integrated in one OSINT platform.
 category: social-media
 inputs: [username, email, phone]
 outputs: [social_profile]
 type: web
 cost: freemium
 passive: true
-account_required: false
+account_required: true
+notes: Some username searches work without an account. Full platform access requires an account, and premium data is paid.

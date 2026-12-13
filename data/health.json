@@ -7331,12 +7331,11 @@
     "last_ok": "2026-12-07"
   },
   "usersearch": {
-    "status": "unverified",
+    "status": "up",
     "failures": 0,
-    "last_checked": "2026-12-07",
-    "http": 403,
-    "reason": "HTTP 403 (bot protection)",
-    "last_ok": "2026-11-02"
+    "last_checked": "2026-12-13",
+    "http": 200,
+    "last_ok": "2026-12-13"
   },
   "usgs-earthexplorer": {
     "status": "up",
